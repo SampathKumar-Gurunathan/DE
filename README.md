@@ -1,2 +1,2 @@
 # DE
-Data Engineering Materials
+Data Engineering Materials for Blogs
